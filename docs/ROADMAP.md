@@ -275,14 +275,20 @@ triggers and the intake checklist matter more than the dates.
 
 Standing triggers to watch, using the Phase 1.2 manifest ritual:
 
-- `CEC-1306A` Schedule 3 and `CEC-1308B` Schedule 2: both go by SFTP and their
-  templates are available only on request. If either template is published at
-  a retrievable URL, the intake checklist runs.
+- `CEC-1306A` Schedule 3 and `CEC-1308B` Schedule 2: both go by SFTP. Both
+  templates were published at retrievable URLs in December 2026 and are
+  recorded in the source manifest (checked 2026-12-19). Whether to run the
+  intake checklist for them is an open scope decision: they are not portal
+  filings, and the Schedule 3 template disagrees with its own instructions.
 - `CEC-1304`: filed by email or mail, form is a spreadsheet, no CSV template.
   Out of scope unless the Commission publishes a CSV channel. Approximating a
   spreadsheet form remains rejected.
-- Any revision of the four current instruction PDFs (rev. 07/14/2025) or the
-  five templates. Hash drift is the signal; a revision can invalidate quotes,
+- Any revision of the four current instruction PDFs (CEC-1306A rev.
+  12/18/2026, the other three rev. 07/14/2025) or the
+  templates. Hash drift is one signal, not the only one: the 12/18/2026
+  CEC-1306A revision was posted at a new URL while the old URL kept hashing
+  as recorded, so the watcher reported nothing. Re-read the program page's
+  links as well. A revision can invalidate quotes,
   severities and even the QP007 applicability split, which is derived from
   transcribed text and therefore follows the text automatically (ADR 0007).
 - The data dictionary the workshop deck promises. If it is published openly,

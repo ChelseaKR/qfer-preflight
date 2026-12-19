@@ -50,9 +50,9 @@ Prose that is not an entry, with a ### that is not a heading inside a sentence.
 
 ## Manifest
 
-### CEC-1306A instructions, rev. 07/14/2025
+### CEC-1306A instructions, rev. 12/18/2026
 
-- url: https://www.energy.ca.gov/sites/default/files/2025-07/1306A_Instructions_07142025_ada.pdf
+- url: https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf
 - sha256: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 - retrieved: 2026-08-26
 - cited by: CEC-1306A-S1 and CEC-1306A-S2 profiles; most field rules
@@ -70,7 +70,7 @@ Prose that is not an entry, with a ### that is not a heading inside a sentence.
 - retrieved: 2026-08-26
 """
 
-_A_URL = "https://www.energy.ca.gov/sites/default/files/2025-07/1306A_Instructions_07142025_ada.pdf"
+_A_URL = "https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf"
 _B_URL = "https://www.energy.ca.gov/sites/default/files/2025-07/1306B_Instructions_07142025_ada.pdf"
 
 

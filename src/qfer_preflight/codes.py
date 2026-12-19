@@ -21,7 +21,8 @@ from types import MappingProxyType
 # ---------------------------------------------------------------------------
 # Source: "County Numbers and Corresponding Names (for California)", the table
 # printed at the end of the CEC-1306A, CEC-1306B, CEC-1308B and CEC-1308C
-# instruction documents (all rev. 07/14/2025). The four printings are identical.
+# instruction documents (CEC-1306A rev. 12/18/2026, the other three rev.
+# 07/14/2025). The four printings are identical.
 #
 # The instructions describe the data type as "numeric data type for county
 # numbers 1-58 and 99, and text data type for county "00"".
@@ -134,8 +135,8 @@ PADDED_COUNTY_NUMBERS: Mapping[str, str] = MappingProxyType(_PADDED_COUNTY_NUMBE
 # Residential CEC Custom Classification Codes
 # ---------------------------------------------------------------------------
 # Source: "Residential CEC Custom Classification Codes", the table printed at
-# the end of the CEC-1306A and CEC-1308B instruction documents
-# (rev. 07/14/2025). Both printings are identical.
+# the end of the CEC-1306A (rev. 12/18/2026) and CEC-1308B (rev. 07/14/2025)
+# instruction documents. Both printings are identical.
 #
 # Transcribed exactly as published. The published table has no RE3100, RE3500,
 # RE3600 or RE3800 entry, so this mapping has none either.
@@ -177,8 +178,8 @@ RESIDENTIAL_CLASSIFICATION_CODES: Mapping[str, str] = MappingProxyType(
 # CEC custom classification codes for non-residential special cases
 # ---------------------------------------------------------------------------
 # Source: the table headed "Description / Classification Code" in the
-# CEC-1306A and CEC-1308B instruction documents (rev. 07/14/2025), immediately
-# below the "NAICS Code" field definition.
+# CEC-1306A (rev. 12/18/2026) and CEC-1308B (rev. 07/14/2025) instruction
+# documents, immediately below the "NAICS Code" field definition.
 _CUSTOM_CLASSIFICATION_CODES: dict[str, str] = {
     "925190": "Streetlighting",
     "221311": "Water pumping, municipal water supply",
@@ -209,7 +210,7 @@ GAS_RATE_CODES: Mapping[str, str] = MappingProxyType(_GAS_RATE_CODES)
 # ---------------------------------------------------------------------------
 # Customer Type (CEC-1306A Schedule 1)
 # ---------------------------------------------------------------------------
-# Source: CEC-1306A instructions (rev. 07/14/2025), Schedule 1 Instructions,
+# Source: CEC-1306A instructions (rev. 12/18/2026), Schedule 1 Instructions,
 # "Customer Type": "D = Direct Access Customer, B = Bundled Customer,
 # C = Community Choice Aggregation."
 _CUSTOMER_TYPES: dict[str, str] = {
@@ -275,8 +276,11 @@ VALID_UDC_VALUES: frozenset[str] = frozenset({"PGE", "SCE", "SDGE"})
 # Calendar quarters
 # ---------------------------------------------------------------------------
 # Source: the "When to file" section common to the CEC-1306A, CEC-1306B,
-# CEC-1308B and CEC-1308C instructions (rev. 07/14/2025): "Submit monthly data
-# for the previous quarter by the 15th of February, May, August, and November."
+# CEC-1308B and CEC-1308C instructions (CEC-1306A rev. 12/18/2026, the others
+# rev. 07/14/2025): "Submit monthly data for the previous quarter by the 15th
+# of February, May, August, and November." The CEC-1306A revision adds: "If the
+# UDC has set up an arrangement to submit monthly data annually, the deadline
+# is on the 15th of February of the following year."
 QUARTER_MONTHS: Mapping[int, tuple[int, ...]] = MappingProxyType(
     {
         1: (1, 2, 3),
