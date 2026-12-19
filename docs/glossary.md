@@ -138,7 +138,7 @@ checks it is written as digits alone.
 
 Some forms publish more than one report shape under one form number, numbered
 as schedules. `CEC-1306A` has three; this tool covers Schedules 1 and 2, and
-Schedule 3 goes by a separate channel with no published template. `CEC-1308B`
+Schedule 3 goes by a separate channel and is not a portal filing. `CEC-1308B`
 has two; this tool covers Schedule 1 for the same reason. A profile id names
 the schedule where there is one: `CEC-1306A-S1`.
 

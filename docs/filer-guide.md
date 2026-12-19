@@ -155,7 +155,7 @@ uv run qfer-preflight check example.csv
 CEC-1306A Schedule 1, UDC Electricity Sales and Deliveries Quarterly Report.
 Authority: California Code of Regulations, Title 20, Section 1306(a).
 Instructions:
-<https://www.energy.ca.gov/sites/default/files/2025-07/1306A_Instructions_07142025_ada.pdf>
+<https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf>
 
 Synthetic example:
 
@@ -203,7 +203,7 @@ message.
 CEC-1306A Schedule 2, UDC Retail Rate Description Quarterly Report.
 Authority: California Code of Regulations, Title 20, Section 1306(a).
 Instructions:
-<https://www.energy.ca.gov/sites/default/files/2025-07/1306A_Instructions_07142025_ada.pdf>
+<https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf>
 
 Synthetic example:
 

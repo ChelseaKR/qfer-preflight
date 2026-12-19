@@ -33,7 +33,11 @@ QFER_PROGRAM_URL = (
 
 _FILES_BASE = "https://www.energy.ca.gov/sites/default/files/2025-07"
 
-INSTRUCTIONS_1306A = f"{_FILES_BASE}/1306A_Instructions_07142025_ada.pdf"
+# CEC-1306A was revised on 12/18/2026 and posted under a new directory; the
+# other three instruction documents are still the 07/14/2025 revision.
+INSTRUCTIONS_1306A = (
+    "https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf"
+)
 INSTRUCTIONS_1306B = f"{_FILES_BASE}/1306B_Instructions_07142025_ada.pdf"
 INSTRUCTIONS_1308B = f"{_FILES_BASE}/1308B_Instructions_07142025_ada.pdf"
 INSTRUCTIONS_1308C = f"{_FILES_BASE}/1308C_Instructions_07142025_ada.pdf"
@@ -134,7 +138,7 @@ PROFILE_1306A_S1 = Profile(
     title="CEC-1306A Schedule 1, UDC Electricity Sales and Deliveries Quarterly Report",
     authority="California Code of Regulations, Title 20, Section 1306(a)",
     instructions_url=INSTRUCTIONS_1306A,
-    instructions_name="CEC-1306A instructions (rev. 07/14/2025)",
+    instructions_name="CEC-1306A instructions (rev. 12/18/2026)",
     template_url=TEMPLATE_1306A_S1,
     header=(
         "CompanyNumber",
@@ -162,7 +166,7 @@ PROFILE_1306A_S2 = Profile(
     title="CEC-1306A Schedule 2, UDC Retail Rate Description Quarterly Report",
     authority="California Code of Regulations, Title 20, Section 1306(a)",
     instructions_url=INSTRUCTIONS_1306A,
-    instructions_name="CEC-1306A instructions (rev. 07/14/2025)",
+    instructions_name="CEC-1306A instructions (rev. 12/18/2026)",
     template_url=TEMPLATE_1306A_S2,
     header=(
         "CompanyNumber",

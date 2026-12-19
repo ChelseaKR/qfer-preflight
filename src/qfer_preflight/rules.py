@@ -65,15 +65,19 @@ _NON_NUMERIC_QUOTE: Mapping[str, str] = {
         "Do not add any non-numeric characters, such as letters, spaces, "
         "comma separator, dollar sign, etc."
     ),
-    # The CEC-1306A instructions read "letter" rather than "letters".
-    "CEC-1306A-S1": (
-        "Do not add any non-numeric characters, such as letter, spaces, "
-        "comma separator, dollar sign, etc."
-    ),
+    # The CEC-1306A instructions read "letter" rather than "letters" until the
+    # 12/18/2026 revision, which reads "letters" like the default.
     "CEC-1308B-S1": (
         "Do not add any non-numeric characters such as letters, spaces, "
         "comma separator, dollar sign, etc."
     ),
+}
+
+_CSV_FORMAT_QUOTE: Mapping[str, str] = {
+    "*": "The data must be submitted in a comma-separated values (CSV) format.",
+    # The CEC-1306A instructions, rev. 12/18/2026, reworded the sentence.
+    "CEC-1306A-S1": "Data must be submitted in comma-separated values (CSV) format.",
+    "CEC-1306A-S2": "Data must be submitted in comma-separated values (CSV) format.",
 }
 
 _WHEN_TO_FILE_QUOTE = (
@@ -228,7 +232,7 @@ RULE_SPECS: tuple[RuleSpec, ...] = (
         title="Input must be a non-empty file that parses as CSV",
         severity=Severity.ERROR,
         locator='"How to file", requirement to submit comma-separated values',
-        quote="The data must be submitted in a comma-separated values (CSV) format.",
+        quote=_CSV_FORMAT_QUOTE,
         applies=_always,
         tags=("structural",),
     ),
@@ -326,7 +330,12 @@ RULE_SPECS: tuple[RuleSpec, ...] = (
         title="Month must be a whole number from 1 to 12",
         severity=Severity.ERROR,
         locator='field definition "Month Number"',
-        quote="Numeric month (i.e., 1, 2, 3, ..., 12).",
+        quote={
+            "*": "Numeric month (i.e., 1, 2, 3, ..., 12).",
+            # Transcribed as published, defect included (ADR 0002): the
+            # CEC-1308C instructions list only three months here.
+            "CEC-1308C": "Numeric month (i.e., 1, 2, 3).",
+        },
         applies=lambda p: p.month_column is not None,
         tags=("field",),
     ),
@@ -347,11 +356,18 @@ RULE_SPECS: tuple[RuleSpec, ...] = (
             'field definition "County Number" and the table "County Numbers '
             'and Corresponding Names (for California)"'
         ),
-        quote=(
-            "Provide the county number where the end-use customer consumed the "
-            "reported energy. A table of county numbers and their corresponding "
-            "county names is provided at the end of this document."
-        ),
+        quote={
+            "*": (
+                "Provide the county number where the end-use customer consumed the "
+                "reported energy. A table of county numbers and their corresponding "
+                "county names is provided at the end of this document."
+            ),
+            # The CEC-1308C instructions word the field definition differently.
+            "CEC-1308C": (
+                "County numbers where end-use customers consume the reported "
+                "energy. A list of county numbers and names is provided on page 3."
+            ),
+        },
         applies=lambda p: p.county_column is not None,
         tags=("field", "codeset"),
     ),
@@ -472,7 +488,11 @@ RULE_SPECS: tuple[RuleSpec, ...] = (
         title="Company Number must be present on every row",
         severity=Severity.ERROR,
         locator='field definition "Company Number"',
-        quote="The identification number assigned by CEC staff.",
+        quote={
+            "*": "The identification number assigned by CEC staff.",
+            # The CEC-1308C instructions name the gas retailer in the sentence.
+            "CEC-1308C": "The identification number of the gas retailer assigned by CEC staff.",
+        },
         applies=lambda p: p.company_number_column is not None,
         tags=("field",),
     ),

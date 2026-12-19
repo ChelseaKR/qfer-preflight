@@ -396,7 +396,10 @@ somewhere. Here is where it was looked for and what turned up.
 
 - The QFER program page links nine documents: four instruction PDFs and five
   CSV templates. None is a NAICS list, and no archived snapshot of that page
-  has ever linked one.
+  has ever linked one. Re-read on 2026-12-19, it links eleven: the two added
+  are the Schedule 3 and `CEC-1308B` Schedule 2 templates, and neither is a
+  NAICS list. The 12/18/2026 revision of the CEC-1306A instructions still
+  names the list without linking it and prints only the four custom codes.
 - The phrase is not a hyperlink in either instruction PDF, and neither PDF
   carries a NAICS appendix. The only six-digit codes printed anywhere in them
   are the four CEC custom codes (`925190`, `221311`, `221312`, `999999`).
@@ -558,9 +561,12 @@ portal, and its published form is a spreadsheet with no CSV template to
 validate against. Rather than approximate it, this tool leaves it out.
 
 `CEC-1306A` Schedule 3 and `CEC-1308B` Schedule 2 are not covered either. Both
-are submitted by SFTP rather than through the portal, and the workshop deck
-directs their filers to email the Commission for the instructions and the
-template. Neither template is published, so there is nothing to transcribe.
+are submitted by secure file transfer rather than through the portal. Until
+December 2026 neither template was published; on 2026-12-19 the program page
+links both, and the CEC-1306A revision of 12/18/2026 adds Schedule 3
+instructions. They are recorded in `docs/source-manifest.md` but not validated:
+they are not portal filings, and the published Schedule 3 template has five
+columns where its instructions print six.
 
 ## Sources
 
@@ -569,7 +575,10 @@ from secondary sources.
 
 - QFER program page:
   <https://www.energy.ca.gov/rules-and-regulations/energy-suppliers-reporting/quarterly-fuel-and-energy-reporting-qfer>
-- CEC-1306A instructions (rev. 07/14/2025):
+- CEC-1306A instructions (rev. 12/18/2026):
+  <https://www.energy.ca.gov/sites/default/files/2026-12/1306A_Instructions_12182026_ada.pdf>
+- The superseded 07/14/2025 revision of the CEC-1306A instructions, still
+  served but no longer linked from the program page. No rule cites it.
   <https://www.energy.ca.gov/sites/default/files/2025-07/1306A_Instructions_07142025_ada.pdf>
 - The previous published revision of the CEC-1306A instructions, still live and
   still linked by the Commission's forms page in May 2025. It is read for one

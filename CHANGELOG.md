@@ -11,6 +11,36 @@ breaking change and is recorded here.
 
 ## [Unreleased]
 
+### Changed
+
+- **CEC-1306A now cites the instructions revised 12/18/2026.** The Commission
+  posted the revision at a new URL, so the old URL kept hashing as recorded and
+  the source watcher could not see it; it was found on 2026-12-19 by re-reading
+  the program page's links. The header rows and code tables did not change. Two
+  quoted sentences did, and their transcriptions follow the new text: QP001
+  ("Data must be submitted in comma-separated values (CSV) format.") and QP020
+  ("letters" where the old text read "letter"). No rule's behavior changed.
+- **The revision adds an annual filing arrangement to "When to file":** "If the
+  UDC has set up an arrangement to submit monthly data annually, the deadline is
+  on the 15th of February of the following year." QP030 still warns when a
+  CEC-1306A Schedule 1 file spans more than one quarter, which an annual filer's
+  file will. It stays a warning, per ADR 0003; whether it should say more is
+  left open.
+- **CEC-1308C quotes for QP011, QP013 and QP021 are now its own text.** They had
+  carried the CEC-1306A wording, which the CEC-1308C instructions do not print.
+  Each is now transcribed from the CEC-1308C document, defects included (its
+  Month Number reads "i.e., 1, 2, 3"). No rule's behavior changed.
+- Every document in `docs/source-manifest.md` was re-fetched on 2026-12-19; all
+  recorded digests matched. The `CEC-1306A` Schedule 3 and `CEC-1308B` Schedule
+  2 templates, published in December 2026, are recorded there and cited by no
+  rule: both are filed by secure file transfer, not the portal.
+
+### Security
+
+- filelock 3.32.3 to 4.7.0 and msgpack 1.2.1 to 1.2.4, development-only
+  dependencies of pip-audit, for the advisories that had failed the scheduled
+  Security workflow since 2026-11-02.
+
 ### Added
 
 - **`check --naics-list PATH`, so QP018 can reach a verdict for a filer who holds
